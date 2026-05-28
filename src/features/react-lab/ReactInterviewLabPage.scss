@@ -1,0 +1,42 @@
+.react-lab {
+  &__native-form {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 12px;
+  }
+
+  &__alert,
+  &__note {
+    margin-top: 12px;
+  }
+
+  &__ref-row {
+    display: flex;
+    gap: 12px;
+    margin-top: 12px;
+  }
+
+  &__raw-input {
+    flex: 1;
+    min-width: 0;
+    height: 32px;
+    padding: 4px 11px;
+    border: 1px solid $border-color;
+    border-radius: 6px;
+    outline: none;
+
+    &:focus {
+      border-color: $theme-color;
+    }
+  }
+}
+
+@media (max-width: 767px) {
+  .react-lab {
+    &__native-form,
+    &__ref-row {
+      grid-template-columns: 1fr;
+      flex-direction: column;
+    }
+  }
+}

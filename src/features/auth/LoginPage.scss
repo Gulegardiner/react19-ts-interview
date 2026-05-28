@@ -1,0 +1,14 @@
+.login-page {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 24px;
+  background:
+    linear-gradient(90deg, rgba(58, 18, 28, 0.86), rgba(58, 18, 28, 0.2)),
+    url('/assets/home-banner.png') center / cover;
+
+  &__panel {
+    width: min(100%, 420px);
+  }
+}

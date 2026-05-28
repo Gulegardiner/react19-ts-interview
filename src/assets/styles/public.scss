@@ -1,0 +1,31 @@
+.w-full {
+  width: 100%;
+}
+
+.flex-box-start {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.flex-box-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.gap-16 {
+  gap: 16px;
+}
+
+.mb-16 {
+  margin-bottom: 16px;
+}
+
+.mb-24 {
+  margin-bottom: 24px;
+}
+
+.text-secondary {
+  color: $text-secondary;
+}

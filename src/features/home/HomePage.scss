@@ -1,0 +1,24 @@
+.home-hero {
+  display: flex;
+  align-items: center;
+  min-height: 280px;
+  margin-bottom: 24px;
+  padding: 40px;
+  color: #fff;
+  background:
+    linear-gradient(90deg, rgba(58, 18, 28, 0.88), rgba(58, 18, 28, 0.28)),
+    url('/assets/home-banner.png') center / cover;
+  border-radius: 8px;
+
+  .ant-typography {
+    max-width: 720px;
+    color: #fff;
+  }
+}
+
+@media (max-width: 767px) {
+  .home-hero {
+    min-height: 240px;
+    padding: 24px;
+  }
+}

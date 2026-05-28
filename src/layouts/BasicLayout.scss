@@ -1,0 +1,52 @@
+.basic-layout {
+  min-height: 100vh;
+  background: $bg-page;
+
+  &__header {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 64px;
+    padding: 0 24px;
+    background: #fff;
+    border-bottom: 1px solid $border-color;
+
+    img {
+      width: 34px;
+      height: 34px;
+      object-fit: contain;
+    }
+
+    .ant-typography {
+      margin: 0;
+    }
+  }
+
+  &__sider {
+    border-right: 1px solid $border-color;
+  }
+
+  &__content {
+    min-width: 0;
+  }
+}
+
+.route-loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 320px;
+}
+
+@media (max-width: 767px) {
+  .basic-layout__header {
+    padding: 0 12px;
+
+    .ant-typography {
+      font-size: 16px;
+    }
+  }
+}

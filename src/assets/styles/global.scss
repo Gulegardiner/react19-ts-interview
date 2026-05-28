@@ -1,0 +1,16 @@
+.ant-card,
+.ant-btn,
+.ant-input,
+.ant-select-selector {
+  transition: all 0.2s ease;
+}
+
+.ant-table-wrapper {
+  overflow-x: auto;
+}
+
+.surface {
+  background: #fff;
+  border: 1px solid $border-color;
+  border-radius: 8px;
+}
